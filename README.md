@@ -27,7 +27,7 @@ HAL_printf("format test: %d\r\n", 7);
 
 > [!TIP]
 > `HAL_printf()` は `HAL_StatusTypeDef` 型を返します。  
-> `HAL_Error` が帰ってきた場合、 `HAL_printf_SetInstance()` が実行されていないか UART 送信の過程でエラーが起きています。 (区別できるようになる機能追加予定)
+> `HAL_ERROR` が帰ってきた場合、 `HAL_printf_SetInstance()` が実行されていないか UART 送信の過程でエラーが起きています。 (区別できるようになる機能追加予定)
 
 ## 使い方 (Advanced): DMA送信
 1. Basicの手順で動作することを確認
@@ -53,4 +53,4 @@ HAL_printf_EnableDMA();
 > [!TIP]
 > `HAL_printf_EnableDMA()` は `HAL_StatusTypeDef` 型を返します。  
 > `HAL_OK` の場合は初期化に成功しており、 DMA 送信されます。  
-> `HAL_OK` 出ない場合は初期化に失敗しており、 `HAL_UART_RegisterCallback()` の結果が返されます。
+> `HAL_OK` でない場合は初期化に失敗しており、 `HAL_UART_RegisterCallback()` の結果が返されます。
